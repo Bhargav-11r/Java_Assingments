@@ -1,13 +1,13 @@
 package com.employee.management;
-
-public class Employee {
+//Entity Module
+public class Employee {                                                    //Entity /Object Type
 	private int employeeId;
 	private String name;
 	private int age;
 	private String dept;
 	private double salary;
 	
-	public Employee(int employeeId,String name,int age,String dept,double salary) {
+	public Employee(int employeeId,String name,int age,String dept,double salary) {   //Constructor 
 		this.employeeId = employeeId;
 		this.name = name;
 		this.age = age;
@@ -53,7 +53,7 @@ public class Employee {
 	}
 	
 	@Override
-	public String toString() {
+	public String toString() {                                       // toString method to increase code readability 
 		return "Employee [employeeId=" + employeeId + ", name=" + name + ", age=" + age + ", dept=" + dept + ", salary="
 				+ salary + "]";
 	}
