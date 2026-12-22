@@ -5,7 +5,10 @@ import java.util.ArrayList;
 public class BookServices {
 	
 	Scanner sc = new Scanner(System.in);
-	ArrayList<Book> books = new ArrayList<Book>();
+    ArrayList<Book> books = new ArrayList<Book>();
+	public ArrayList<Book> getBooks(){
+		return books;
+	}
 	public void addBook() {
 		System.out.println("Enter the number if books to add to the system :");
 		int numberOfBooks = sc.nextInt();
@@ -17,8 +20,8 @@ public class BookServices {
 			String name = sc.nextLine();
 			System.out.println("Enter Price of book :");
 			double price = sc.nextDouble();
-			System.out.println("Book Status will change from \"None\" to (\"Issued\"/\"Borrowed\"/\"Return\")");
-			String status = null;
+			System.out.println("Book Status will change from \"Available\" to (\"Issued\"/\"Borrowed\"/\"Return\")");
+			String status = "Available";
 			
 			Book book = new Book(id,name,price,status);
 			books.add(book);
