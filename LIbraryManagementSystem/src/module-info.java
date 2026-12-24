@@ -4,5 +4,5 @@
 /**
  * 
  */
-module LIbraryManagementSystem {
+module src.LIbraryManagementSystem {
 }
